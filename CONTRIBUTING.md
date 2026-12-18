@@ -7,9 +7,16 @@ repository. Approval requests and the review rules are covered by
 
 ## Before you start
 
-Open an [issue](https://github.com/Silo-Community/silo-plugins/issues) before
-changing catalog schema, the approval registry format, release ingestion,
-signature policy, or automation.
+We accept pull requests from maintainers and eligible contributors. Contributors
+need a previous pull request merged in a Silo repository or a maintainer’s
+invitation.
+
+Bug fixes do not require a new issue. Describe the problem and how you verified
+the fix in the pull request. Link an existing issue if one covers the bug.
+
+For work beyond a bug fix, coordinate with maintainers before changing catalog
+schema, the approval registry format, release ingestion, signature policy, or
+automation.
 
 Catalog entries are generated from a plugin's published GitHub release by the
 update workflow. Do not hand-edit `manifest.json` to work around a missing or
